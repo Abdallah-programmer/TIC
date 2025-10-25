@@ -1,0 +1,4 @@
+mathcourse|1|Algebra|20
+historycourse|2|World History|15
+programmingcourse|3|C# Basics|25
+historycourse|4|Ancient Greece|10
